@@ -1,77 +1,28 @@
-# Projet-Tkinter
-# 📚 Bibliothèque - Système de Gestion
+# Library management desktop application — Tkinter
 
-## 📝 Description
+A Python desktop application for managing a small library. The source is separated into database and graphical-interface modules for books, members, loans and statistics.
 
-Application de bureau développée en Python pour la gestion complète d'une bibliothèque.  
-Elle permet aux bibliothécaires de gérer les livres, les membres abonnés et les emprunts via une interface graphique conviviale Tkinter.
+## Repository contents
 
-## 🎯 Fonctionnalités implémentées
+- `bibliotheque_app/main.py` — application entry point.
+- `database.py` — database access.
+- `gui_livres.py`, `gui_membres.py`, `gui_emprunts.py` — library management screens.
+- `gui_statistiques.py` — statistics interface.
+- `bibliotheque.db` — SQLite database.
+- `Projet Tkinter.pdf` — project document.
 
-### 📖 Gestion des livres
-- ✅ Ajouter un nouveau livre (titre, auteur, genre, année, nombre d'exemplaires)
-- ✅ Modifier les informations d'un livre existant
-- ✅ Supprimer un livre (uniquement s'il n'a aucun emprunt en cours)
-- ✅ Rechercher un livre par titre ou auteur
-- ✅ Afficher la liste complète des livres dans un tableau
+## Technologies
 
-### 👥 Gestion des membres
-- ✅ Enregistrer un nouveau membre (nom, prénom, email, numéro d'adhésion)
-- ✅ Modifier les informations d'un membre
-- ✅ Supprimer un membre (uniquement sans emprunt en cours)
-- ✅ Rechercher un membre par nom ou numéro d'adhésion
-- ✅ Afficher tous les membres dans un tableau
+Python, Tkinter, SQLite
 
-### 🔄 Gestion des emprunts
-- ✅ Enregistrer un nouvel emprunt avec vérification :
-  - Vérifier qu'il reste des exemplaires disponibles
-  - Vérifier que le membre n'a pas déjà ce livre non rendu
-- ✅ Date d'emprunt automatique (date du jour)
-- ✅ Date de retour prévue automatique (+14 jours)
-- ✅ Enregistrer le retour d'un livre
-- ✅ Rechercher des emprunts par titre ou nom de membre
-- ✅ Afficher tous les emprunts avec leur statut (En cours / Rendu)
+## Run locally
 
-### 📊 Statistiques (Bonus)
-- ✅ Nombre total de livres en stock
-- ✅ Nombre d'exemplaires disponibles
-- ✅ Nombre d'emprunts en cours
-- ✅ Liste des 5 livres les plus empruntés
+Install Python 3. Run `python bibliotheque_app/main.py` from the repository root. The application uses the included SQLite database file; keep the database and source files in their expected relative locations.
 
-## 🛠️ Technologies utilisées
+## Notes
 
-| Technologie | Rôle |
-|-------------|------|
-| **Python 3.x** | Langage de programmation principal |
-| **Tkinter** | Interface graphique (GUI) |
-| **SQLite3** | Base de données locale |
-| **ttk** | Widgets modernes pour Tkinter |
+This repository is a learning and development project. Refer to the source code and project-specific documentation for exact dependencies, configuration, and implementation details.
 
-## 📁 Structure du projet
+## Author
 
-bibliotheque_app/
-
-├── main.py # Point d'entrée de l'application
-
-├── database.py # Gestion de la base de données SQLite
-
-├── gui_livres.py # Interface de gestion des livres
-
-├── gui_membres.py # Interface de gestion des membres
-
-├── gui_emprunts.py # Interface de gestion des emprunts
-
-├── gui_statistiques.py # Interface des statistiques (bonus)
-
-└── bibliotheque.db # Base de données (créée automatiquement)
-
-## 🚀 Installation et exécution
-
-## 📷 Screenshots
-
-![Surface de Projet tkinter (bibliotheque.app)](PTS.png)
-
-
-### Prérequis
-- Python 3.6 ou supérieur
-- Tkinter (inclus par défaut avec Python)
+Aymen ELYAAKOUBI · [GitHub](https://github.com/Aymen-ELYAAKOUBI)
